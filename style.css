@@ -1,0 +1,66 @@
+body {
+    font-family: "Times New Roman", serif;/* second style change*/
+    background-color: black;/* third style change*/
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+/* This helps set up the format of the whole page by setting a default font, background color, and makes it so that everything is centered on the page and go side by side. This also makes it so that the containers go on top of each other instead of next to each other so that there can be a separate header/banner */
+.header {
+    padding-top: 30px;
+    display:flex;
+    justify-content: center;
+}/* This formats the header/banner on the page to be in the center and that theres a distance of 30px from the top of the page*/
+
+.page {
+    display:flex;
+    height: 600px;
+    text-align: justify;
+    color: white;
+    justify-content:space-evenly;
+    padding: 15px;
+    /* This makes it so that the text inside the containers are white and that the content in them are spaaced evenly. It also makes the text be set as justify and that the containers are 600px tall. The padding gives a distance of 15px to the content inside the container */
+    
+    .images {
+        
+        border: 40px solid transparent;
+        border-image:url(images/lace.png) 220 round; /* This creates the lace borders around the central container */
+        overflow: scroll; /* This creates a sidescroll for the container */
+        overflow-x: hidden; /* This hides the scroll for the bottom of the container */
+        
+    }
+    
+    .side {
+        
+        background-color: #5e0e08; /* This gives the container a background color */
+        background-clip: padding-box; /* This keeps the background color inside of the padding of the container */
+        padding-left: 25px; /* These help with the distance of padding that's inside the container, which makes the inside content look more organized */
+        padding-right: 25px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        font-size: 18px;/* This changed the size of the font inside the container */
+        border: 40px solid transparent;
+        border-image:url(images/lace.png) 220 round; /* This creates the lace borders around the side containers */
+        overflow: scroll; /* This is the sidescroll */ 
+        overflow-x: hidden;/* This hides the scroll at the bottom */
+    }
+
+  #buynow:hover{
+    content: url(images/buynowwhite.png); /* This makes it so that the BUY NOW image changes to a different image when you hover over it */
+  }
+
+    }
+
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    

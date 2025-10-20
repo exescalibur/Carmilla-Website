@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>♰ carmilla ♰</title> <!-- style change 1 -->
+    <link href="style.css" rel="stylesheet" type="text/css" media="all"> <!-- I decided to use a separate CSS style sheet since I've had practice using CSS like this before and since I made all the images myself I felt like it would be easier than having to host them on another website -->
+  </head>
+  <body>
+    
+      <div class="header">
+      <img src="images/header.png" alt="carmilla" width="90%" height="auto"> <!-- This is the header image. I wanted it to adjust size based on your screen so I used 90% and auto for the width and height rather than setting specific pixels-->
+      </div>
+       
+      <div class="page">
+          <div style="flex-basis: 300px" class="side"> <!-- i'm using flexbox to help with formatting in css. This is a container where I will put the features and payment. -->
+          
+          <h2>Features</h2><!-- first header -->
+          <ul>
+            <li><em>Immersive Animated Cutscenes:</em> Become one with Laura as you experience her journey</li>
+            <li><em>Your Choices Matter:</em> Is it possible to create an ending where everyone’s happy?</li> 
+            <li><em>Variety of Puzzles:</em> Discover the secrets of the castle as you explore</li>
+            <li><em>Solve the Mystery:</em> Go into detective mode to collect evidence and discover what everyone is hiding from you</li>
+            <li><em>Perfect for Fans of Gothic Literature:</em> Find easter eggs to your favorite Victorian pieces</li> 
+          </ul> <!-- makes bullet pointed list of features -->
+          <img src="images/buynowred.png" alt="BUY NOW" width="120px" height="auto" id="buynow">
+          <img src="images/twenty.png" alt="$20.00" width="120px" height="auto"> <!-- I decided to use images for the buy now and price sign so that they can be more stylized since they don't need actual functionality for this project. The "Buy Now" image has an id because I wanted to make it change on hover -->
+        
+          </div>
+          
+          
+          <div style="flex-basis: 600px" class="images"> <!-- This is a container for the images that would display the gameplay -->
+            <img src="images/cover.png" alt="carmilla cover page" width="550px" height="auto">
+            <img src="images/carmillawalk.gif" alt="carmilla walks with you" width="550px" height="auto">
+            <img src="images/carmilla door.png" alt="are you sure that your door's locked?" width="550px" height="auto">
+            <img src="images/carmillabed.gif" alt="a strange creature approaches your bed..." width="550px" height="auto">
+          </div>
+          <div style="flex-basis: 300px" class="side"> <!-- This is a container for the overview of the game and its description. It has the same class as the container for the features as I wanted them to have the same formatting. -->
+          <h2>Overview</h2><!-- second header -->
+              <div class="overview">
+              <p>Since birth, you’ve resided in your father’s castle without a single friend to accompany you. With a dead mother, and a life in the isolated countryside, you're desperate for someone to call your companion. After pleading with your father, the mysterious girl that fell out of a carriage will be staying with you while waiting for her mother’s return. Ending your loneliness in the draughty castle, she follows you everywhere - how could you not love her? Despite the joy that her arrival brings, a terrible plague has taken over the local village, and your dear Carmilla is starting to act a bit strange…</p>
+              <p>Carmilla is a mystery visual novel with a drop of horror. Inspired by the classic Gothic novella by Sheridan Le Fanu, play as Laura, a girl isolated in her father’s castle, as she discovers the mysteries of her new friend. Solve the puzzles of the castle that you once knew so well and become a makeshift detective as more concerning details arise. Your choices ultimately decide your fate, will you be able to save yourself before it's too late?
+                </p>
+              </div>
+                   
+          
+          </div>
+          
+          
+      </div>
+      
+  </body>
+</html>
